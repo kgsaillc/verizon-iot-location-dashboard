@@ -1,0 +1,6 @@
+streamlit>=1.30
+sdksio-verizon-apis-sdk==2.0.0
+pandas
+folium
+streamlit-folium
+python-dateutil
